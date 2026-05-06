@@ -1,3 +1,7 @@
 ros2_ws/build
 ros2_ws/install
 ros2_ws/log
+yahboomcar_ws/build
+yahboomcar_ws/install
+yahboomcar_ws/log
+yahboomcar_ws/
