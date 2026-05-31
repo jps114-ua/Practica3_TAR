@@ -1,0 +1,128 @@
+[0.000000] (-) TimerEvent: {}
+[0.000876] (yahboomcar_description) JobQueued: {'identifier': 'yahboomcar_description', 'dependencies': OrderedDict()}
+[0.000996] (yahboomcar_nav) JobQueued: {'identifier': 'yahboomcar_nav', 'dependencies': OrderedDict()}
+[0.001038] (yahboomcar_description) JobStarted: {'identifier': 'yahboomcar_description'}
+[0.006839] (yahboomcar_nav) JobStarted: {'identifier': 'yahboomcar_nav'}
+[0.099576] (-) TimerEvent: {}
+[0.200022] (-) TimerEvent: {}
+[0.300611] (-) TimerEvent: {}
+[0.400997] (-) TimerEvent: {}
+[0.501277] (-) TimerEvent: {}
+[0.601701] (-) TimerEvent: {}
+[0.702184] (-) TimerEvent: {}
+[0.802545] (-) TimerEvent: {}
+[0.821577] (yahboomcar_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/workspace/yahboomcar_ws/build/yahboomcar_description/build', '--no-deps', 'symlink_data'], 'cwd': '/workspace/yahboomcar_ws/build/yahboomcar_description', 'env': {'SUDO_GID': '1000', 'MAIL': '/var/mail/root', 'USER': 'root', 'HOSTNAME': 'jordi', 'HOME': '/root', 'LC_CTYPE': 'C.UTF-8', 'SUDO_UID': '1000', 'LOGNAME': 'root', 'TERM': 'xterm-256color', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin', 'DISPLAY': ':0', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SUDO_COMMAND': '/usr/bin/colcon build --symlink-install', 'SHELL': '/bin/bash', 'SUDO_USER': 'jordi-docker', 'PWD': '/workspace/yahboomcar_ws/build/yahboomcar_description', 'TZ': 'Europe/Madrid', 'COLCON': '1', 'PYTHONPATH': '/workspace/yahboomcar_ws/build/yahboomcar_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/yahboomcar_ws/install/yahboomcar_description/lib/python3.10/site-packages:'}, 'shell': False}
+[0.827931] (yahboomcar_nav) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/workspace/yahboomcar_ws/build/yahboomcar_nav/build', '--no-deps', 'symlink_data'], 'cwd': '/workspace/yahboomcar_ws/build/yahboomcar_nav', 'env': {'SUDO_GID': '1000', 'MAIL': '/var/mail/root', 'USER': 'root', 'HOSTNAME': 'jordi', 'HOME': '/root', 'LC_CTYPE': 'C.UTF-8', 'SUDO_UID': '1000', 'LOGNAME': 'root', 'TERM': 'xterm-256color', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin', 'DISPLAY': ':0', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SUDO_COMMAND': '/usr/bin/colcon build --symlink-install', 'SHELL': '/bin/bash', 'SUDO_USER': 'jordi-docker', 'PWD': '/workspace/yahboomcar_ws/build/yahboomcar_nav', 'TZ': 'Europe/Madrid', 'COLCON': '1', 'PYTHONPATH': '/workspace/yahboomcar_ws/build/yahboomcar_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/yahboomcar_ws/install/yahboomcar_nav/lib/python3.10/site-packages:'}, 'shell': False}
+[0.902738] (-) TimerEvent: {}
+[1.003148] (-) TimerEvent: {}
+[1.075116] (yahboomcar_description) StdoutLine: {'line': b'running develop\n'}
+[1.075375] (yahboomcar_nav) StdoutLine: {'line': b'running develop\n'}
+[1.103323] (-) TimerEvent: {}
+[1.166073] (yahboomcar_description) StdoutLine: {'line': b'running egg_info\n'}
+[1.166288] (yahboomcar_description) StdoutLine: {'line': b'creating yahboomcar_description.egg-info\n'}
+[1.166807] (yahboomcar_description) StdoutLine: {'line': b'writing yahboomcar_description.egg-info/PKG-INFO\n'}
+[1.166999] (yahboomcar_description) StdoutLine: {'line': b'writing dependency_links to yahboomcar_description.egg-info/dependency_links.txt\n'}
+[1.167087] (yahboomcar_description) StdoutLine: {'line': b'writing entry points to yahboomcar_description.egg-info/entry_points.txt\n'}
+[1.167405] (yahboomcar_description) StdoutLine: {'line': b'writing requirements to yahboomcar_description.egg-info/requires.txt\n'}
+[1.167715] (yahboomcar_description) StdoutLine: {'line': b'writing top-level names to yahboomcar_description.egg-info/top_level.txt\n'}
+[1.167869] (yahboomcar_nav) StdoutLine: {'line': b'running egg_info\n'}
+[1.167960] (yahboomcar_nav) StdoutLine: {'line': b'creating yahboomcar_nav.egg-info\n'}
+[1.168059] (yahboomcar_nav) StdoutLine: {'line': b'writing yahboomcar_nav.egg-info/PKG-INFO\n'}
+[1.168131] (yahboomcar_nav) StdoutLine: {'line': b'writing dependency_links to yahboomcar_nav.egg-info/dependency_links.txt\n'}
+[1.168201] (yahboomcar_nav) StdoutLine: {'line': b'writing entry points to yahboomcar_nav.egg-info/entry_points.txt\n'}
+[1.168270] (yahboomcar_nav) StdoutLine: {'line': b'writing requirements to yahboomcar_nav.egg-info/requires.txt\n'}
+[1.168337] (yahboomcar_nav) StdoutLine: {'line': b'writing top-level names to yahboomcar_nav.egg-info/top_level.txt\n'}
+[1.168403] (yahboomcar_nav) StdoutLine: {'line': b"writing manifest file 'yahboomcar_nav.egg-info/SOURCES.txt'\n"}
+[1.168468] (yahboomcar_description) StdoutLine: {'line': b"writing manifest file 'yahboomcar_description.egg-info/SOURCES.txt'\n"}
+[1.168619] (yahboomcar_description) StdoutLine: {'line': b"reading manifest file 'yahboomcar_description.egg-info/SOURCES.txt'\n"}
+[1.169453] (yahboomcar_nav) StdoutLine: {'line': b"reading manifest file 'yahboomcar_nav.egg-info/SOURCES.txt'\n"}
+[1.169773] (yahboomcar_description) StdoutLine: {'line': b"writing manifest file 'yahboomcar_description.egg-info/SOURCES.txt'\n"}
+[1.170511] (yahboomcar_nav) StdoutLine: {'line': b"writing manifest file 'yahboomcar_nav.egg-info/SOURCES.txt'\n"}
+[1.171144] (yahboomcar_description) StdoutLine: {'line': b'running build_ext\n'}
+[1.171500] (yahboomcar_description) StdoutLine: {'line': b'Creating /workspace/yahboomcar_ws/install/yahboomcar_description/lib/python3.10/site-packages/yahboomcar-description.egg-link (link to .)\n'}
+[1.172078] (yahboomcar_nav) StdoutLine: {'line': b'running build_ext\n'}
+[1.172591] (yahboomcar_description) StdoutLine: {'line': b'\n'}
+[1.172794] (yahboomcar_description) StdoutLine: {'line': b'Installed /workspace/yahboomcar_ws/build/yahboomcar_description\n'}
+[1.172879] (yahboomcar_description) StdoutLine: {'line': b'running symlink_data\n'}
+[1.172956] (yahboomcar_description) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/ament_index\n'}
+[1.173048] (yahboomcar_description) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/ament_index/resource_index\n'}
+[1.173559] (yahboomcar_description) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/ament_index/resource_index/packages\n'}
+[1.173725] (yahboomcar_nav) StdoutLine: {'line': b'Creating /workspace/yahboomcar_ws/install/yahboomcar_nav/lib/python3.10/site-packages/yahboomcar-nav.egg-link (link to .)\n'}
+[1.173810] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/resource/yahboomcar_description -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/ament_index/resource_index/packages\n'}
+[1.173890] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/package.xml -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description\n'}
+[1.173966] (yahboomcar_description) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch\n'}
+[1.174054] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/gazebo_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch\n'}
+[1.174285] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/description_multi_robot1.launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch\n'}
+[1.174358] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/description_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch\n'}
+[1.174474] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/description_multi_robot2.launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch\n'}
+[1.174546] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/display_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch\n'}
+[1.174638] (yahboomcar_description) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf\n'}
+[1.174709] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/urdf/MicroROS_robot2.urdf -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf\n'}
+[1.174813] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/urdf/yahboomcar_robot2.urdf -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf\n'}
+[1.174931] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/urdf/MicroROS.urdf -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf\n'}
+[1.175068] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/urdf/MicroROS_robot1.urdf -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf\n'}
+[1.175135] (yahboomcar_description) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/worlds\n'}
+[1.175200] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/worlds/obstacles.world -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/worlds\n'}
+[1.175267] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/worlds/maze_2.world -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/worlds\n'}
+[1.175357] (yahboomcar_description) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.175489] (yahboomcar_nav) StdoutLine: {'line': b'Installing stop_car script to /workspace/yahboomcar_ws/install/yahboomcar_nav/lib/yahboomcar_nav\n'}
+[1.175558] (yahboomcar_nav) StdoutLine: {'line': b'Installing stop_robot1_car script to /workspace/yahboomcar_ws/install/yahboomcar_nav/lib/yahboomcar_nav\n'}
+[1.175624] (yahboomcar_nav) StdoutLine: {'line': b'Installing stop_robot2_car script to /workspace/yahboomcar_ws/install/yahboomcar_nav/lib/yahboomcar_nav\n'}
+[1.175688] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/zh_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.175796] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/yh_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.175854] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/radar_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.175913] (yahboomcar_nav) StdoutLine: {'line': b'\n'}
+[1.175970] (yahboomcar_nav) StdoutLine: {'line': b'Installed /workspace/yahboomcar_ws/build/yahboomcar_nav\n'}
+[1.176033] (yahboomcar_nav) StdoutLine: {'line': b'running symlink_data\n'}
+[1.176090] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/jq2_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.176156] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/zq_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.176221] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/radar_Link3x.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.176286] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/imu_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.176346] (yahboomcar_nav) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/ament_index\n'}
+[1.176407] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/jq1_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.176468] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/base_link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.176528] (yahboomcar_description) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/yq_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes\n'}
+[1.176587] (yahboomcar_nav) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/ament_index/resource_index\n'}
+[1.176643] (yahboomcar_nav) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/ament_index/resource_index/packages\n'}
+[1.176700] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/resource/yahboomcar_nav -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/ament_index/resource_index/packages\n'}
+[1.176759] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/package.xml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav\n'}
+[1.176824] (yahboomcar_nav) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.176879] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/map_gmapping_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.176936] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/navigation_dwb_app_launch.xml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177001] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/navigation_dwb_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177061] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/cartographer_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177118] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/occupancy_grid_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177180] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/map_gmapping_app_launch.xml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177242] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/multi_nav_display_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177301] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/map_cartographer_app_launch.xml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177359] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/map_cartographer_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177422] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/display_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177482] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/save_map_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch\n'}
+[1.177542] (yahboomcar_nav) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params\n'}
+[1.177599] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/robot2_nav_params.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params\n'}
+[1.177657] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/robot1_nav_params.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params\n'}
+[1.177721] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/teb_nav_params.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params\n'}
+[1.177779] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/lds_2d.lua -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params\n'}
+[1.177837] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/dwb_nav_params.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params\n'}
+[1.177893] (yahboomcar_nav) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.177950] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/yahboomcar.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178019] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/testa.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178079] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/aa.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178139] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/test1219.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178197] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/yahboom_map.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178252] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/test1219.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178309] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/Sss.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178366] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/Sss.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178423] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/yahboom_map.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178481] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/aa.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178541] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/yahboomcar.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178600] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/testa.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps\n'}
+[1.178681] (yahboomcar_nav) StdoutLine: {'line': b'creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/rviz\n'}
+[1.178740] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/rviz/multi_nav.rviz -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/rviz\n'}
+[1.178799] (yahboomcar_nav) StdoutLine: {'line': b'symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/rviz/view.rviz -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/rviz\n'}
+[1.202249] (yahboomcar_description) CommandEnded: {'returncode': 0}
+[1.203484] (-) TimerEvent: {}
+[1.216643] (yahboomcar_description) JobEnded: {'identifier': 'yahboomcar_description', 'rc': 0}
+[1.218447] (yahboomcar_nav) CommandEnded: {'returncode': 0}
+[1.227404] (yahboomcar_nav) JobEnded: {'identifier': 'yahboomcar_nav', 'rc': 0}
+[1.227853] (-) EventReactorShutdown: {}

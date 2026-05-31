@@ -12,12 +12,13 @@ export containerName=ros_humble
 sleep 3 && \
         xhost +local:`docker inspect --format='{{ .Config.Hostname }}' $containerName` >/dev/null 2>&1 &
 
-docker run --rm -it -e DISPLAY=${DISPLAY} \
+docker run --privileged --rm -it -e DISPLAY=${DISPLAY} \
         -v /tmp/.X11-unix:/tmp/.X11-unix:rw --network host \
         --workdir="/workspace" \
         --volume="$PWD:/workspace:rw" -e "TERM=xterm-256color" \
         --volume="$PWD/yahboomcar_ws:/root/yahboomcar_ws" \
         --name $containerName \
+		--device=/dev/video0:/dev/video0 \
         ros_humble:latest bash
 
 # docker run --rm -it \

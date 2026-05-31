@@ -1,0 +1,48 @@
+[0.823s] Invoking command in '/workspace/yahboomcar_ws/build/yahboomcar_description': PYTHONPATH=/workspace/yahboomcar_ws/build/yahboomcar_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/yahboomcar_ws/install/yahboomcar_description/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/yahboomcar_ws/build/yahboomcar_description/build --no-deps symlink_data
+[1.074s] running develop
+[1.165s] running egg_info
+[1.166s] creating yahboomcar_description.egg-info
+[1.166s] writing yahboomcar_description.egg-info/PKG-INFO
+[1.166s] writing dependency_links to yahboomcar_description.egg-info/dependency_links.txt
+[1.166s] writing entry points to yahboomcar_description.egg-info/entry_points.txt
+[1.166s] writing requirements to yahboomcar_description.egg-info/requires.txt
+[1.167s] writing top-level names to yahboomcar_description.egg-info/top_level.txt
+[1.167s] writing manifest file 'yahboomcar_description.egg-info/SOURCES.txt'
+[1.168s] reading manifest file 'yahboomcar_description.egg-info/SOURCES.txt'
+[1.169s] writing manifest file 'yahboomcar_description.egg-info/SOURCES.txt'
+[1.170s] running build_ext
+[1.171s] Creating /workspace/yahboomcar_ws/install/yahboomcar_description/lib/python3.10/site-packages/yahboomcar-description.egg-link (link to .)
+[1.172s] 
+[1.172s] Installed /workspace/yahboomcar_ws/build/yahboomcar_description
+[1.172s] running symlink_data
+[1.172s] creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/ament_index
+[1.172s] creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/ament_index/resource_index
+[1.173s] creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/ament_index/resource_index/packages
+[1.173s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/resource/yahboomcar_description -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/ament_index/resource_index/packages
+[1.173s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/package.xml -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description
+[1.173s] creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch
+[1.173s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/gazebo_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch
+[1.173s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/description_multi_robot1.launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch
+[1.173s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/description_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch
+[1.173s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/description_multi_robot2.launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch
+[1.174s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/launch/display_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/launch
+[1.174s] creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf
+[1.174s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/urdf/MicroROS_robot2.urdf -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf
+[1.174s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/urdf/yahboomcar_robot2.urdf -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf
+[1.174s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/urdf/MicroROS.urdf -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf
+[1.174s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/urdf/MicroROS_robot1.urdf -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/urdf
+[1.174s] creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/worlds
+[1.174s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/worlds/obstacles.world -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/worlds
+[1.174s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/worlds/maze_2.world -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/worlds
+[1.174s] creating /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.175s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/zh_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.175s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/yh_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.175s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/radar_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.175s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/jq2_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.175s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/zq_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.175s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/radar_Link3x.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.175s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/imu_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.175s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/jq1_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.175s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/base_link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.176s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_description/meshes/yq_Link.STL -> /workspace/yahboomcar_ws/install/yahboomcar_description/share/yahboomcar_description/meshes
+[1.201s] Invoked command in '/workspace/yahboomcar_ws/build/yahboomcar_description' returned '0': PYTHONPATH=/workspace/yahboomcar_ws/build/yahboomcar_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/yahboomcar_ws/install/yahboomcar_description/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/yahboomcar_ws/build/yahboomcar_description/build --no-deps symlink_data
