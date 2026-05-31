@@ -1,0 +1,60 @@
+[0.823s] Invoking command in '/workspace/yahboomcar_ws/build/yahboomcar_nav': PYTHONPATH=/workspace/yahboomcar_ws/build/yahboomcar_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/yahboomcar_ws/install/yahboomcar_nav/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/yahboomcar_ws/build/yahboomcar_nav/build --no-deps symlink_data
+[1.068s] running develop
+[1.161s] running egg_info
+[1.161s] creating yahboomcar_nav.egg-info
+[1.161s] writing yahboomcar_nav.egg-info/PKG-INFO
+[1.161s] writing dependency_links to yahboomcar_nav.egg-info/dependency_links.txt
+[1.161s] writing entry points to yahboomcar_nav.egg-info/entry_points.txt
+[1.161s] writing requirements to yahboomcar_nav.egg-info/requires.txt
+[1.161s] writing top-level names to yahboomcar_nav.egg-info/top_level.txt
+[1.161s] writing manifest file 'yahboomcar_nav.egg-info/SOURCES.txt'
+[1.162s] reading manifest file 'yahboomcar_nav.egg-info/SOURCES.txt'
+[1.163s] writing manifest file 'yahboomcar_nav.egg-info/SOURCES.txt'
+[1.165s] running build_ext
+[1.166s] Creating /workspace/yahboomcar_ws/install/yahboomcar_nav/lib/python3.10/site-packages/yahboomcar-nav.egg-link (link to .)
+[1.168s] Installing stop_car script to /workspace/yahboomcar_ws/install/yahboomcar_nav/lib/yahboomcar_nav
+[1.168s] Installing stop_robot1_car script to /workspace/yahboomcar_ws/install/yahboomcar_nav/lib/yahboomcar_nav
+[1.168s] Installing stop_robot2_car script to /workspace/yahboomcar_ws/install/yahboomcar_nav/lib/yahboomcar_nav
+[1.169s] 
+[1.169s] Installed /workspace/yahboomcar_ws/build/yahboomcar_nav
+[1.169s] running symlink_data
+[1.169s] creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/ament_index
+[1.169s] creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/ament_index/resource_index
+[1.169s] creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/ament_index/resource_index/packages
+[1.169s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/resource/yahboomcar_nav -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/ament_index/resource_index/packages
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/package.xml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav
+[1.170s] creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/map_gmapping_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/navigation_dwb_app_launch.xml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/navigation_dwb_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/cartographer_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/occupancy_grid_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/map_gmapping_app_launch.xml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/multi_nav_display_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/map_cartographer_app_launch.xml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/map_cartographer_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/display_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/launch/save_map_launch.py -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/launch
+[1.170s] creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/robot2_nav_params.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/robot1_nav_params.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params
+[1.170s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/teb_nav_params.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/lds_2d.lua -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/params/dwb_nav_params.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/params
+[1.171s] creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/yahboomcar.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/testa.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/aa.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/test1219.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/yahboom_map.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/test1219.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/Sss.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/Sss.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/yahboom_map.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/aa.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/yahboomcar.yaml -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/maps/testa.pgm -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/maps
+[1.171s] creating /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/rviz
+[1.171s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/rviz/multi_nav.rviz -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/rviz
+[1.172s] symbolically linking /workspace/yahboomcar_ws/build/yahboomcar_nav/rviz/view.rviz -> /workspace/yahboomcar_ws/install/yahboomcar_nav/share/yahboomcar_nav/rviz
+[1.212s] Invoked command in '/workspace/yahboomcar_ws/build/yahboomcar_nav' returned '0': PYTHONPATH=/workspace/yahboomcar_ws/build/yahboomcar_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/yahboomcar_ws/install/yahboomcar_nav/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/yahboomcar_ws/build/yahboomcar_nav/build --no-deps symlink_data
